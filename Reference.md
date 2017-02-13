@@ -14,6 +14,8 @@ This is a collection of the references for the different api endpoints. Here you
   4. Get all Device from User
   5. Get Device from User
 6. <a href="https://github.com/TobitSoftware/chayns-backend/wiki/Reference-Push">Push</a>
+  1. Push to UAC Group
+  2. Push to User
 7. <a href="https://github.com/TobitSoftware/chayns-backend/wiki/Reference-Device">Device</a>
 8. <a href="https://github.com/TobitSoftware/chayns-backend/wiki/Reference-Group">Group</a>
 9. <a href="https://github.com/TobitSoftware/chayns-backend/wiki/Reference-Group-Member">Group Member</a>
