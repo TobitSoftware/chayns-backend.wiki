@@ -59,7 +59,8 @@ The part 'TappID:Secret' has to be Base64 encoded.
 
 ### Create UAC Group
 This method allows you to create a Tapp-UAC group.
-Tapp UAC groups are based on the installed Developer Tapp. If the Tapp is deleted, the UAC group will be removed automaticly.
+
+_Tapp UAC groups are based on the installed Developer Tapp. If the Tapp is deleted, the UAC group will be removed automaticly._
 
 ```
 POST https://api.chayns.net/v2.0/{LocationID}/UAC
@@ -92,7 +93,8 @@ The part 'TappID:Secret' has to be Base64 encoded.
 
 ### Modify UAC Group
 This method allows you to modify the name and app name of a Tapp-UAC group.
-Tapp UAC groups are based on the installed Developer Tapp. If the Tapp is deleted, the UAC group will be removed automaticly.
+
+_Tapp UAC groups are based on the installed Developer Tapp. If the Tapp is deleted, the UAC group will be removed automaticly._
 
 ```
 PATCH https://api.chayns.net/v2.0/{LocationID}/UAC/{GroupID}
@@ -126,7 +128,8 @@ The part 'TappID:Secret' has to be Base64 encoded.
 
 ### Delete UAC Group
 This method deletes a Tapp-UAC group.
-Tapp UAC groups are based on the installed Developer Tapp. If the Tapp is deleted, the UAC group will be removed automaticly.
+
+_Tapp UAC groups are based on the installed Developer Tapp. If the Tapp is deleted, the UAC group will be removed automaticly._
 
 ```
 DELETE https://api.chayns.net/v2.0/{LocationID}/UAC/{GroupID}
