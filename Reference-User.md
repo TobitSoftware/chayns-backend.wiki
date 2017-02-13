@@ -1,4 +1,11 @@
-### Get all users
+### Table of Contents
+* [Get all Users](#getAll)
+* [Get User](#get)
+* [Get UAC Groups](#getAllGroups)
+* [Get all Devices from user](#getAllDevices)
+* [Get Device from user](#getDevice)
+
+### <a name="getAll">Get all users</a>
 This method will get information about all users of this site. It returns one object for each user.
 
 ```
@@ -32,7 +39,7 @@ FirstName, LastName, Name, Gender, PersonId
 
 ***
 
-### Get user
+### <a name="get">Get user</a>
 This method will get information about a specific user.
 
 ```
@@ -64,7 +71,7 @@ The part 'TappID:Secret' has to be Base64 encoded.
 
 ***
 
-### Get UAC Groups
+### <a name="getAllGroups">Get UAC Groups</a>
 This method lists all the UAC groups of the user that belongs to the location. It returns one object for each group.
 
 ```
@@ -95,7 +102,7 @@ Name, ShowName, TappId
 
 ***
 
-### Get all Devices from User
+### <a name="getAllDevices">Get all Devices from User</a>
 This method lists all registered devices of the user. It returns one object for each device.
 
 ```
@@ -129,7 +136,7 @@ Udid, SysName, SysVersion, AppVersion
 
 ***
 
-### Get Device from User
+### <a name="getDevice">Get Device from User</a>
 This method lists all registered devices of the user. It returns one object for each device.
 
 ```
