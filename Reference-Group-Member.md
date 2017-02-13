@@ -1,4 +1,13 @@
-### Get all UAC Members
+### Table of Content 
+* [Get all UAC Members](#getAll)
+* [Get UAC Member](#get)
+* [Add User to UAC Group](#add)
+* [Delete User from UAC Group](#delete)
+
+
+***
+
+### <a name="getAll">Get all UAC Members</a>
 This method will get information about all members of an UAC group. It returns one object for each member.
 
 ```
@@ -32,7 +41,7 @@ FirstName, LastName, Name, Gender
 
 ***
 
-### Get UAC Member
+### <a name="get">Get UAC Member</a>
 This method will get information about a specific member of an UAC group.
 
 ```
@@ -64,7 +73,7 @@ The part 'TappID:Secret' has to be Base64 encoded.
 
 ***
 
-### Add User to UAC Group
+### <a name="add">Add User to UAC Group</a>
 This method adds a user to a specific Tapp-UAC group. It returns information about the added user.
 
 _Tapp UAC groups are based on the installed Developer Tapp. If the Tapp is deleted, the UAC group will be removed automaticly._
@@ -98,7 +107,7 @@ The part 'TappID:Secret' has to be Base64 encoded.
 
 ***
 
-### Delete User from UAC Group
+### <a name="delete">Delete User from UAC Group</a>
 This method removes a User from a Tapp-UAC group.
 
 _Tapp UAC groups are based on the installed Developer Tapp. If the Tapp is deleted, the UAC group will be removed automaticly._
