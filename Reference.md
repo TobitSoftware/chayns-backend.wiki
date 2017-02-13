@@ -1,4 +1,4 @@
-This is a collection of the references for the different api endpoints. Here you can find every method the backend API supports.
+This is a collection of the references for the different api endpoints. This list contains every method the backend API supports.
 
 ### Table of Contents
 1. <a href="https://github.com/TobitSoftware/chayns-backend/wiki/Reference-AccessToken">AccessToken</a>
