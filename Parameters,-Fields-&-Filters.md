@@ -1,6 +1,6 @@
 ### Parameters
 
-The different endpoints of the chayns Backend API often use the same parameters. So here is an overview of the basic parameters that everyone should know.
+The different endpoints of the chayns Backend API often use the same parameters. So here is an overview of the basic parameters that every user of the API should know.
 
 **LocationID**<br>
 The ID of the current location. Can be found in the chayns.env.site object.
