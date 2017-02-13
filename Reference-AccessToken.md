@@ -35,7 +35,7 @@ Provide the PageAccessToken or TobitAccessToken you want to read.
 
 **Parameter**
 * LocationID : int - Can be found in chayns.env.site.
-* AccessToken : string - The accessToken you want to read. It can be either a pageAccessToken or a tobitAccessToken.
+* AccessToken : string - The accessToken you want to read. It can be either a pageAccessToken or a tobitAccessToken. It is set in the authorization header.
 
 **Result** (PageAccessToken)
 * developerId : int -
