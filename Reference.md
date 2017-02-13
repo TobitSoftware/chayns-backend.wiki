@@ -1,4 +1,4 @@
-This is a collection of the different references to the different api endpoints.
+This is a collection of the references for the different api endpoints.
 
 ### Table of Contents
 1. <a href="https://github.com/TobitSoftware/chayns-backend/wiki/Reference-AccessToken">AccessToken</a>
