@@ -38,21 +38,21 @@ Provide the PageAccessToken or TobitAccessToken you want to read.
 * AccessToken : string - The accessToken you want to read. It can be either a pageAccessToken or a tobitAccessToken. It is set in the authorization header.
 
 **Result** (PageAccessToken)
-* developerId : int -
-* tappId: int - 
-* locationId : int -
-* expires : Date - 
-* tokenType.type : int -
-* tokenType.name : string - 
-* permissions : string[] - 
+* developerId : int - The developerId of the user who added the developerTapp to the tapp administration in the TSPN.
+* tappId: int - The id of the tapp the accessToken was created on.
+* locationId : int - The id of the location the accessToken was created on.
+* expires : Date - The expiration date of the accessToken.
+* tokenType.type : int - Specifies whether the token is a pageAccessToken(3) or tobitAccessToken(1).
+* tokenType.name : string - The name of the specific token.
+* permissions : string[] - An array containing all the permissions this pageAccessToken contains.
 
 **Result** (UserAccessToken)
-* locationId : int - 
-* userId : int -
-* personId : string
-* facebookUserId : string -
-* firstName : string - 
-* lastName : string - 
-* expires : Date - 
-* tokenType.type : int - 
-* tokenType.name : string -
+* locationId : int - The id of the location the accessToken was created on.
+* userId : int - The id of the user the token belongs to.
+* personId : string - The personId of the user the token belongs to.
+* facebookUserId : string - The facebookUserId of the user the token belongs to.
+* firstName : string - The firstname of the specified user.
+* lastName : string - The lastname of the specified user.
+* expires : Date - The expiration date of the accessToken.
+* tokenType.type : int - Specifies whether the token is a pageAccessToken(3) or tobitAccessToken(1).
+* tokenType.name : string -The name of the specific token.
