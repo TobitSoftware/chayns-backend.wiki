@@ -1,8 +1,8 @@
-### Get Location Information
+### Send intercom message
 This method allows you to send intercom messages to users, UAC groups and chayns® sites. It is also possible to create a group chat. At least one of the recipient lists below has to be provided. Alternatively the tobitAccessToken of the current user can be provided, to send a message from the current user to the site. On success the http status 'created' will be returned.
 
 ```
-GET https://api.chayns.net/v2.0/{LocationID}/Intercom
+POST https://api.chayns.net/v2.0/{LocationID}/Intercom
 ```
 
 **Permissions**<br>
