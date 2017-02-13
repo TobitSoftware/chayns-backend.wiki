@@ -2,6 +2,8 @@ This is a collection of the different references to the different api endpoints.
 
 ### Table of Contents
 1. <a href="https://github.com/TobitSoftware/chayns-backend/wiki/Reference-AccessToken">AccessToken</a>
+  1. Create PageAccessToken
+  2. Read TobitAccessToken or PageAccessToken
 2. <a href="https://github.com/TobitSoftware/chayns-backend/wiki/Reference-Location">Location</a>
 3. <a href="https://github.com/TobitSoftware/chayns-backend/wiki/Reference-Intercom">Intercom</a>
 4. <a href="https://github.com/TobitSoftware/chayns-backend/wiki/Reference-Email">Email</a>
