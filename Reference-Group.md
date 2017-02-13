@@ -1,4 +1,14 @@
-### Get all UAC Groups
+### Table of Contents
+* [Get all UAC Groups](#getAll)
+* [Get UAC Group](#get)
+* [Create UAC Group](#create)
+* [Modify UAC Group](#modify)
+* [Delete  UAC Group](#delete)
+
+
+***
+
+### <a name="getAll">Get all UAC Groups</a>
 This method will get information about all UAC groups of the site. It returns one object for each group.
 
 ```
@@ -28,7 +38,7 @@ Name, ShowName, TappId
 
 ***
 
-### Get UAC Group
+### <a name="get">Get UAC Group</a>
 This method will get information about a specific UAC group.
 
 ```
@@ -57,7 +67,7 @@ The part 'TappID:Secret' has to be Base64 encoded.
 
 ***
 
-### Create UAC Group
+### <a name="create">Create UAC Group</a>
 This method allows you to create a Tapp-UAC group.
 
 _Tapp UAC groups are based on the installed Developer Tapp. If the Tapp is deleted, the UAC group will be removed automaticly._
@@ -91,7 +101,7 @@ The part 'TappID:Secret' has to be Base64 encoded.
 
 ***
 
-### Modify UAC Group
+### <a name="modify">Modify UAC Group</a>
 This method allows you to modify the name and app name of a Tapp-UAC group.
 
 _Tapp UAC groups are based on the installed Developer Tapp. If the Tapp is deleted, the UAC group will be removed automaticly._
@@ -126,7 +136,7 @@ The part 'TappID:Secret' has to be Base64 encoded.
 
 ***
 
-### Delete UAC Group
+### <a name="delete">Delete UAC Group</a>
 This method deletes a Tapp-UAC group.
 
 _Tapp UAC groups are based on the installed Developer Tapp. If the Tapp is deleted, the UAC group will be removed automaticly._
