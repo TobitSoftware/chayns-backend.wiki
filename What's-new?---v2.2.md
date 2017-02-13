@@ -1,10 +1,10 @@
-###v2.2
+###v2.02
 **What's new?**
 * It is now possible to send emails via the Backend API
 
 ***
 
-### v2.1
+### v2.01
 **What's new?**
 * Its is now possible to send intercom messages via the Backend API
 
