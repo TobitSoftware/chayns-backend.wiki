@@ -129,5 +129,3 @@ The part 'TappID:Secret' has to be Base64 encoded.
 * TappID : int - Can be found in chayns.env.site.tapp.
 * GroupID : int - Can be found in chayns.env.
 * UserID : int - Can be found in chayns.env.user.
-
-***
