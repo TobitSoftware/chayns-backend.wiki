@@ -1,4 +1,4 @@
-### Table of Content 
+### Table of Contents
 * [Get all UAC Members](#getAll)
 * [Get UAC Member](#get)
 * [Add User to UAC Group](#add)
