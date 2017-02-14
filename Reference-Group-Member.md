@@ -68,7 +68,7 @@ The part 'TappID:Secret' has to be Base64 encoded.
 * name : string - The full name of the user.
 * picture : string - The url to the users facebook profile picture.
 * gender : string - The gender of the current user.
-* userId : int - The userId,
+* userId : int - The userId.
 * personId : string - The users personId.
 
 ***
