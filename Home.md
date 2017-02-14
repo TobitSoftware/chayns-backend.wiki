@@ -1,1 +1,1 @@
-Welcome to the chayns-backend wiki!
+Welcome to our chayns backend wiki. In this wiki we want to give you a small insight on how to work with the chayns® Backend API.
