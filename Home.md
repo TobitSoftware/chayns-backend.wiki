@@ -1,1 +1,20 @@
-Welcome to our chayns backend wiki. In this wiki we want to give you a small insight on how to work with the chayns® Backend API.
+Welcome to our chayns backend wiki. In this wiki we want to give you a small insight on how to work with the chayns® Backend API. It contains an introduction to the backend api, all the version changes and a complete reference for all functions.
+
+See the full Table of Contents below
+
+### Table of Contents
+1. [Home](https://github.com/TobitSoftware/chayns-backend/wiki/)
+2. [Preparation](https://github.com/TobitSoftware/chayns-backend/wiki/Preparation)
+3. [Authorization](https://github.com/TobitSoftware/chayns-backend/wiki/Authorization)
+4. [Parameters, Fields & Filters](https://github.com/TobitSoftware/chayns-backend/wiki/Parameters,-Fields-&-Filters)
+5. [What's new?](https://github.com/TobitSoftware/chayns-backend/wiki/What's-new%3F)
+6. [Reference](https://github.com/TobitSoftware/chayns-backend/wiki/Reference)
+  1. [AccessToken](https://github.com/TobitSoftware/chayns-backend/wiki/AccessToken)
+  2. [Location](https://github.com/TobitSoftware/chayns-backend/wiki/Location)
+  3. [Intercom](https://github.com/TobitSoftware/chayns-backend/wiki/Intercom)
+  4. [Email]https://github.com/TobitSoftware/chayns-backend/wiki/Email)
+  5. [User](https://github.com/TobitSoftware/chayns-backend/wiki/User)
+  6. [Push](https://github.com/TobitSoftware/chayns-backend/wiki/Push)
+  7. [Device](https://github.com/TobitSoftware/chayns-backend/wiki/Device)
+  8. [Group](https://github.com/TobitSoftware/chayns-backend/wiki/Group)
+  9. [Group Member](https://github.com/TobitSoftware/chayns-backend/wiki/Group-Member)
