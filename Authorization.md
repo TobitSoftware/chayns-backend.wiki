@@ -28,5 +28,4 @@ permissions = ['PublicInfo', 'UserInfo', 'DeviceInfo', 'SeeUAC', 'EditUAC', 'Pus
 ```
 
 The request will return an JSON-Object, that contains an string-array named 'data'. The first item of the array is the PageAccessToken.<br>
-[Here]() you can find code examples for creating the PageAccessToken in C#, Node.JS and PHP.
 
