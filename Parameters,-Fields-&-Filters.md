@@ -20,7 +20,7 @@ UID of the users device. Can be found in the chayns.env.device object.
 ***
 
 ### Fields and Filters
-Fields and filters are helpful to precise the request and to limit the data tranfer, to the needed data.
+Fields and filters are helpful to precise the request and to limit the returned data to the data you really need.
 
 **Fields**<br>
 Use fields to get just the information you need. Append them as url parameters, the values are comma-separated.<br>
