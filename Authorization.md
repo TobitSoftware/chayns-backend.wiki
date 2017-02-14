@@ -11,8 +11,8 @@ The authorization header is build up like this
 Authorization: Basic {TappId}:{Secret}
 ```
 
-You have to replace {TappId} and {Secret} (including the brackets) with the tappId of the tappId the request was sent from and the secret that can be found in the tapp administration.
-
+You have to replace {TappId} and {Secret} (including the brackets) with the tappId of the tappId the request was sent from and the secret that can be found in the tapp administration.<br>
+**The part containing {TappId}:{Secret} has to be Base64 encoded.**
 
 ***
 
