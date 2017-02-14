@@ -24,7 +24,9 @@ POST https://api.chayns.net/v2.0/{LocationID}/AccessToken
 ```
 You have to set the Content-Type to 'application/json' and add a Authorization header, with the following scheme
 
-**Basic + Base64String(TappID:Tapp Secret)**
+```
+Authorization: 'Basic' + Base64String(TappID:Tapp Secret)
+```
 
 The request-body has to contain a string-array of permissions for the requested AccessToken, named 'permissions'.
 
