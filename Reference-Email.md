@@ -5,6 +5,9 @@ This method allows you to send emails to users and UAC groups. On success you wi
 POST https://api.chayns.net/v2.0/{LocationID}/Email
 ```
 
+**Snippet**
+* [Send an email to an UAC group](https://github.com/TobitSoftware/chayns-snippets/tree/master/Backend/EmailToGroup)
+
 **Permissions**<br>
 'PublicInfo', 'UserInfo', 'SeeUAC', 'Email'
 
