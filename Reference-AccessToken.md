@@ -5,6 +5,9 @@ This method will create a PageAccessToken.
 POST https://api.chayns.net/v2.0/{LocationID}/AccessToken
 ```
 
+**Snippet**
+* [User Validation](https://github.com/TobitSoftware/chayns-snippets/tree/master/Backend/UserValidation)
+
 **Header**<br>
 Authorization: Basic {TappID}:{Secret}
 
