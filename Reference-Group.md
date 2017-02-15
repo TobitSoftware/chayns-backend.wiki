@@ -67,7 +67,7 @@ The part 'TappID:Secret' has to be Base64 encoded.
 
 ***
 
-### <a name="create">Create UAC Group</a>
+### <a name="create">Create UAC Group</a> - [Snippet](https://github.com/TobitSoftware/chayns-snippets/tree/master/Backend/CreateUACGroup)
 This method allows you to create a Tapp-UAC group.
 
 _Tapp UAC groups are based on the installed Developer Tapp. If the Tapp is deleted, the UAC group will be removed automaticly._
