@@ -5,6 +5,9 @@ This method allows you to send intercom messages to users, UAC groups and chayns
 POST https://api.chayns.net/v2.0/{LocationID}/Intercom
 ```
 
+**Snippet**
+* [Send an intercom message to user](https://github.com/TobitSoftware/chayns-snippets/tree/master/Backend/IntercomToUser)
+
 **Permissions**<br>
 'PublicInfo', 'UserInfo', 'SeeUAC', 'Intercom'
 
