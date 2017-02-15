@@ -86,7 +86,7 @@ POST https://api.chayns.net/v2.0/{LocationID}/UAC/{GroupID}/User/{UserID}
 ```
 
 **Snippet**
-* [Add an user to a UAC group](https://github.com/TobitSoftware/chayns-snippets/tree/master/Backend/AddUserToUacGroup)
+* [Add an user to an UAC group](https://github.com/TobitSoftware/chayns-snippets/tree/master/Backend/AddUserToUacGroup)
 
 **Permissions**<br>
 'PublicInfo', 'UserInfo', 'SeeUAC', 'EditUAC'
