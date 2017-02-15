@@ -41,7 +41,7 @@ FirstName, LastName, Name, Gender
 
 ***
 
-### <a name="get">Get UAC Member</a>
+### <a name="get">Get UAC Member</a> - [Snippet](https://github.com/TobitSoftware/chayns-snippets/tree/master/Backend/CheckForUACGroup)
 This method will get information about a specific member of an UAC group.
 
 ```
@@ -73,7 +73,7 @@ The part 'TappID:Secret' has to be Base64 encoded.
 
 ***
 
-### <a name="add">Add User to UAC Group</a>
+### <a name="add">Add User to UAC Group</a> - [Snippet](https://github.com/TobitSoftware/chayns-snippets/tree/master/Backend/AddUserToUacGroup)
 This method adds a user to a specific Tapp-UAC group. It returns information about the added user.
 
 _Tapp UAC groups are based on the installed Developer Tapp. If the Tapp is deleted, the UAC group will be removed automaticly._
