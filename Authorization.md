@@ -2,7 +2,7 @@ All API calls will be verified using the Tapp Secret along with the TappID, or a
 **We recommend to use the basic authorization scheme using the tapp secret.**
 
 ### Secret
-The secret required for the basic authorization in the backend can be found in the [tapp administration](https://en.tspn.tobit.software/DeveloperTapps).
+The secret required for the basic authorization in the backend can be found in the [tapp administration](https://en.tspn.tobit.software/DeveloperTapps) after your tapp is registered there.
 
 When you're using requests as they are described in the reference section, you will have to build up the requests with an authorization header. This is the point where you are going to need the tapp secret.
 
