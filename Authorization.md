@@ -17,7 +17,7 @@ You have to replace {TappId} and {Secret} (including the brackets) with the tapp
 ***
 
 ### PageAccessToken (not recommended)
-To get an PageAccessToken you have to run a POST request. 
+To get a PageAccessToken you have to run a POST request. 
 
 ```
 POST https://api.chayns.net/v2.0/{LocationID}/AccessToken
@@ -34,5 +34,5 @@ The request-body has to contain a string-array of permissions for the requested 
 permissions = ['PublicInfo', 'UserInfo', 'DeviceInfo', 'SeeUAC', 'EditUAC', 'Push', 'Email'];
 ```
 
-The request will return an JSON-Object, that contains an string-array named 'data'. The first item of the array is the PageAccessToken.<br>
+The request will return a JSON-Object, that contains an string-array named 'data'. The first item of the array is the PageAccessToken.<br>
 
