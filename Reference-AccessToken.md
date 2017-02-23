@@ -1,4 +1,4 @@
-### Create PageAccessToken
+### <a name="create">Create PageAccessToken</a>
 This method will create a PageAccessToken.
 
 ```
@@ -21,7 +21,7 @@ The part 'TappID:Secret' has to be Base64 encoded.
 
 ***
 
-### Read AccessToken
+### <a name="read">Read AccessToken</a>
 This method will return information about a PageAccessToken or a UserAccessToken.
 
 ```
