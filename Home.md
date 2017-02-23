@@ -10,12 +10,13 @@ All API calls will be verified by the Tapp Secret along with the TappID, or by a
 2. [Authorization](https://github.com/TobitSoftware/chayns-backend/wiki/Authorization)
 3. [Parameters, Fields & Filters](https://github.com/TobitSoftware/chayns-backend/wiki/Parameters,-Fields-&-Filters)
 4. [What's new?](https://github.com/TobitSoftware/chayns-backend/wiki/What's-new%3F)
-5. [AccessToken](https://github.com/TobitSoftware/chayns-backend/wiki/Reference-AccessToken)
-6. [Location](https://github.com/TobitSoftware/chayns-backend/wiki/Reference-Location)
-7. [Intercom](https://github.com/TobitSoftware/chayns-backend/wiki/Reference-Intercom)
-8. [Email](https://github.com/TobitSoftware/chayns-backend/wiki/Reference-Email)
-9. [User](https://github.com/TobitSoftware/chayns-backend/wiki/Reference-User)
-10. [Push](https://github.com/TobitSoftware/chayns-backend/wiki/Reference-Push)
-11. [Device](https://github.com/TobitSoftware/chayns-backend/wiki/Reference-Device)
-12. [Group](https://github.com/TobitSoftware/chayns-backend/wiki/Reference-Group)
-13. [Group Member](https://github.com/TobitSoftware/chayns-backend/wiki/Reference-Group-Member)
+5. Reference
+  1. <a href="https://github.com/TobitSoftware/chayns-backend/wiki/Reference-AccessToken">AccessToken</a>
+  2. <a href="https://github.com/TobitSoftware/chayns-backend/wiki/Reference-Location">Location</a>
+  3. <a href="https://github.com/TobitSoftware/chayns-backend/wiki/Reference-Intercom">Intercom</a>
+  4. <a href="https://github.com/TobitSoftware/chayns-backend/wiki/Reference-Email">Email</a>
+  5. <a href="https://github.com/TobitSoftware/chayns-backend/wiki/Reference-User">User</a>
+  6. <a href="https://github.com/TobitSoftware/chayns-backend/wiki/Reference-Push">Push</a>
+  7. <a href="https://github.com/TobitSoftware/chayns-backend/wiki/Reference-Device">Device</a>
+  8. <a href="https://github.com/TobitSoftware/chayns-backend/wiki/Reference-Group">Group</a>
+  9. <a href="https://github.com/TobitSoftware/chayns-backend/wiki/Reference-Group-Member">Group Member</a>
