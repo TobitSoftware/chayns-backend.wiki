@@ -14,17 +14,17 @@ This is a collection of the references for the different api endpoints. This lis
   4. <a href="https://github.com/TobitSoftware/chayns-backend/wiki/Reference-User#getAllDevices">Get all Device from User</a>
   5. <a href="https://github.com/TobitSoftware/chayns-backend/wiki/Reference-User#getDevice">Get Device from User</a>
 6. <a href="https://github.com/TobitSoftware/chayns-backend/wiki/Reference-Push">Push</a>
-  1. Push to UAC Group
-  2. Push to User
+  1. <a href="https://github.com/TobitSoftware/chayns-backend/wiki/Reference-Push#pushToGroup">Push to UAC Group</a>
+  2. <a href="https://github.com/TobitSoftware/chayns-backend/wiki/Reference-Push#pushToUser">Push to User</a>
 7. <a href="https://github.com/TobitSoftware/chayns-backend/wiki/Reference-Device">Device</a>
 8. <a href="https://github.com/TobitSoftware/chayns-backend/wiki/Reference-Group">Group</a>
-  1. Get all UAC Groups
-  2. Get UAC Group
-  3. Create UAC Group
-  4. Modify UAC Group
-  5. Delete UAC Group
+  1. <a href="https://github.com/TobitSoftware/chayns-backend/wiki/Reference-Group#getAll">Get all UAC Groups</a>
+  2. <a href="https://github.com/TobitSoftware/chayns-backend/wiki/Reference-Group#get">Get UAC Group</a>
+  3. <a href="https://github.com/TobitSoftware/chayns-backend/wiki/Reference-Group#create">Create UAC Group</a>
+  4. <a href="https://github.com/TobitSoftware/chayns-backend/wiki/Reference-Group#modify">Modify UAC Group</a>
+  5. <a href="https://github.com/TobitSoftware/chayns-backend/wiki/Reference-Group#delete">Delete UAC Group</a>
 9. <a href="https://github.com/TobitSoftware/chayns-backend/wiki/Reference-Group-Member">Group Member</a>
-  1. Get all UAC Members
-  2. Get UAC Member
-  3. Add User to UAC Group
-  4. Delete User from UAC Group
+  1. <a href="https://github.com/TobitSoftware/chayns-backend/wiki/Reference-Group-Member#getAll">Get all UAC Members</a>
+  2. <a href="https://github.com/TobitSoftware/chayns-backend/wiki/Reference-Group-Member#get">Get UAC Member</a>
+  3. <a href="https://github.com/TobitSoftware/chayns-backend/wiki/Reference-Group-Member#add">Add User to UAC Group</a>
+  4. <a href="https://github.com/TobitSoftware/chayns-backend/wiki/Reference-Group-Member#delete">Delete User from UAC Group</a>
