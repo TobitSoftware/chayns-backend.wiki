@@ -8,11 +8,11 @@ This is a collection of the references for the different api endpoints. This lis
 3. <a href="https://github.com/TobitSoftware/chayns-backend/wiki/Reference-Intercom">Intercom</a>
 4. <a href="https://github.com/TobitSoftware/chayns-backend/wiki/Reference-Email">Email</a>
 5. <a href="https://github.com/TobitSoftware/chayns-backend/wiki/Reference-User">User</a>
-  1. Get all Users
-  2. Get User
-  3. Get UAC Groups
-  4. Get all Device from User
-  5. Get Device from User
+  1. <a href="https://github.com/TobitSoftware/chayns-backend/wiki/Reference-User#getAll">Get all Users</a>
+  2. <a href="https://github.com/TobitSoftware/chayns-backend/wiki/Reference-User#get">Get User</a>
+  3. <a href="https://github.com/TobitSoftware/chayns-backend/wiki/Reference-User#getAllGroups">Get UAC Groups</a>
+  4. <a href="https://github.com/TobitSoftware/chayns-backend/wiki/Reference-User#getAllDevices">Get all Device from User</a>
+  5. <a href="https://github.com/TobitSoftware/chayns-backend/wiki/Reference-User#getDevice">Get Device from User</a>
 6. <a href="https://github.com/TobitSoftware/chayns-backend/wiki/Reference-Push">Push</a>
   1. Push to UAC Group
   2. Push to User
