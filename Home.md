@@ -10,7 +10,7 @@ All API calls will be verified by the Tapp Secret along with the TappID, or by a
 2. [Authorization](https://github.com/TobitSoftware/chayns-backend/wiki/Authorization)
 3. [Parameters, Fields & Filters](https://github.com/TobitSoftware/chayns-backend/wiki/Parameters,-Fields-&-Filters)
 4. [What's new?](https://github.com/TobitSoftware/chayns-backend/wiki/What's-new%3F)
-5. Reference
+5. <a href="https://github.com/TobitSoftware/chayns-backend/wiki/Reference">Reference</a>
   1. <a href="https://github.com/TobitSoftware/chayns-backend/wiki/Reference-AccessToken">AccessToken</a>
   2. <a href="https://github.com/TobitSoftware/chayns-backend/wiki/Reference-Location">Location</a>
   3. <a href="https://github.com/TobitSoftware/chayns-backend/wiki/Reference-Intercom">Intercom</a>
