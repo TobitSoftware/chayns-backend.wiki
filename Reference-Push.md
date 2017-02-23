@@ -1,4 +1,4 @@
-### Push to UAC Group
+### <a name="pushToGroup">Push to UAC Group</a>
 This method send a push notification to a specific UAC group. You need to provide a GroupID. On success the http status 'created' will be returned. Push notifications can only be send if the apps exist.
 
 ```
@@ -23,7 +23,7 @@ The part 'TappID:Secret' has to be Base64 encoded.
 
 ***
 
-### Push to User
+### <a name="pushToUser">Push to User</a>
 This method send a push notification to a specific User. You need to provide a UserID and a LocationID. On success the http status 'created' will be returned. Push notifications can only be send if the apps exist.
 
 ```
