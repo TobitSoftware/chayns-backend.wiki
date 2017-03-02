@@ -5,7 +5,7 @@ With the registration, you will get a Tapp Secret. This secret is very important
 
 All API calls will be verified by the Tapp Secret along with the TappID, or by a PageAccessToken. If you want to send the backend API requests from the frontend, you have to use a PageAccessToken. See [authorization](https://github.com/TobitSoftware/chayns-backend/wiki/Authorization) for information.
 
-![](http://chayns1.tobit.com/SlitteRessource/API/v3.1/docs/Images/backendToken.png)
+![](http://chayns1.tobit.com/SlitteRessource/API/v3.1/docs/Images/backend-token.png)
 
 ### Table of Contents
 1. [Home](https://github.com/TobitSoftware/chayns-backend/wiki/)
