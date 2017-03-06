@@ -8,7 +8,7 @@ When you're using requests as they are described in the reference section, you w
 
 The authorization header is build up like this
 ```
-Authorization: Basic {TappId}:{Secret}
+Authorization: Basic Base64String({TappId}:{Secret})
 ```
 
 You have to replace {TappId} and {Secret} (including the brackets) with the tappId of the tapp the request was sent from and the secret that can be found in the tapp administration.<br>
@@ -25,7 +25,7 @@ POST https://api.chayns.net/v2.0/{LocationID}/AccessToken
 You have to set the Content-Type to 'application/json' and add a Authorization header, with the following scheme
 
 ```
-Authorization: 'Basic' + Base64String(TappID:Tapp Secret)
+Authorization: Basic Base64String({TappId}:{Secret})
 ```
 
 The request-body has to contain a string-array of permissions for the requested AccessToken, named 'permissions'.
