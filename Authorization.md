@@ -1,10 +1,9 @@
 All API calls will be verified using the Tapp Secret along with the TappID, or a PageAccessToken. If you want to send the requests from the frontend, you have to use a PageAccessToken. <br>
-**We recommend to use the basic authorization scheme using the tapp secret.**
 
 ### Secret
-The secret required for the basic authorization in the backend can be found in the [tapp administration](https://en.tspn.tobit.software/DeveloperTapps) after your tapp is registered there.
+The secret required for the basic authorization in the backend can be found in the [tapp administration](https://tspn.tobit.software/DeveloperTapps) after your tapp is registered there.
 
-When you're using requests as they are described in the reference section, you will have to build up the requests with an authorization header. This is the point where you are going to need the tapp secret.
+When you use the backend API we must Identifier your system and the Roles, you have granted. To do so you have to build up the requests with an authorization header. This is the point where you need the tapp secret.
 
 The authorization header is build up like this
 ```
@@ -16,8 +15,8 @@ You have to replace {TappId} and {Secret} (including the brackets) with the tapp
 
 ***
 
-### PageAccessToken (not recommended)
-To get a PageAccessToken you have to run a POST request. 
+### PageAccessToken 
+The PageAccessToken it only 15 minutes valid. You can use it to communicate directly with the API Server. To get a Token you have to run a POST request. 
 
 ```
 POST https://api.chayns.net/v2.0/{LocationID}/AccessToken
