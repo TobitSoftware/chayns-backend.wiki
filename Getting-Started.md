@@ -12,6 +12,8 @@ The current available permissions are
 * Intercom
 * Mail
 
+## Structure
+
 The requests in frontend and backend have the same structure. For the authorization you can use the Tapp Secret along with the TappID in the backend or a PageAccessToken in the frontend. (Take a look at [Authorization](https://github.com/TobitSoftware/chayns-backend/wiki/Authorization) )
 
 The request structure looks like
@@ -19,4 +21,5 @@ The request structure looks like
 https://api.chayns.net/{APIVersion}/{LocationID}/{Controller}/{ObjectID} 
 ```
 
-(the ObjectID parameter is optional).
+* the ApiVersion is a compound of the letter 'v' and the API version. I.e. it could look like 'v2.0'
+* the ObjectID parameter is optional (see reference)
