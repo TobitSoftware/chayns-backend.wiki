@@ -1,6 +1,6 @@
 Welcome to our chayns backend wiki. In this wiki we want to give you a small insight on how to work with the chayns® Backend API. It contains an introduction to the backend api, all the version changes and a complete reference for all functions.
 
-The chayns Backend API is an addition to the chayns Frontend API and provides even more functionality. It allows you to read user data, send intercom messages and push notifications to your customers, to manage UAC groups, and much more.
+The chayns Backend API is an addition to the chayns Frontend API and provides even more functionality. I.e. it allows you to read user data, send intercom messages and push notifications to your customers, to manage UAC groups, and much more.
 
 First of all you need to register your tapp in the tapp administration on the [TSPN](https://tspn.tobit.software/).<br> 
 The TSPN ('Tobit.Software Partner Network') is a place where our partners and external developers can get all the information they need on chayns® and other products of us.
