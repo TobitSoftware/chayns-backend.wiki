@@ -23,3 +23,5 @@ https://api.chayns.net/{APIVersion}/{LocationID}/{Controller}/{ObjectID}
 
 * the ApiVersion is a compound of the letter 'v' and the API version. I.e. it could look like 'v2.0'
 * the ObjectID parameter is optional (see reference)
+
+In addition it is possible to filter your GET requests with fields and filters. Take a look at [this](https://github.com/TobitSoftware/chayns-backend/wiki/Parameters,-Fields-&-Filters) page for more information on parameters, fields and filters.
