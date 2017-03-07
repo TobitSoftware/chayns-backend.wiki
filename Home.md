@@ -10,9 +10,10 @@ Using the installation code instead of a file path, you can immediately install 
 
 ### Table of Contents
 1. [Home](https://github.com/TobitSoftware/chayns-backend/wiki/)
-2. [Authorization](https://github.com/TobitSoftware/chayns-backend/wiki/Authorization)
-3. [Parameters, Fields & Filters](https://github.com/TobitSoftware/chayns-backend/wiki/Parameters,-Fields-&-Filters)
-4. <a href="https://github.com/TobitSoftware/chayns-backend/wiki/Reference">Reference</a>
+2. [Getting Started](https://github.com/TobitSoftware/chayns-backend/wiki/Getting-Started)
+3. [Authorization](https://github.com/TobitSoftware/chayns-backend/wiki/Authorization)
+4. [Parameters, Fields & Filters](https://github.com/TobitSoftware/chayns-backend/wiki/Parameters,-Fields-&-Filters)
+5. <a href="https://github.com/TobitSoftware/chayns-backend/wiki/Reference">Reference</a>
   1. <a href="https://github.com/TobitSoftware/chayns-backend/wiki/Reference-AccessToken">AccessToken</a>
   2. <a href="https://github.com/TobitSoftware/chayns-backend/wiki/Reference-Location">Location</a>
   3. <a href="https://github.com/TobitSoftware/chayns-backend/wiki/Reference-Intercom">Intercom</a>
