@@ -4,7 +4,8 @@ The chayns Backend API is an addition to the chayns Frontend API and provides ev
 
 First of all you need to register your tapp in the tapp administration on the [TSPN](https://en.tspn.tobit.software/).<br> 
 The TSPN ('Tobit.Software Partner Network') is a place where our partners and external developers can get all the information they need on chayns® and other products of us.<br>
-After you registered your tapp in the administration, you will receive a tapp secret and an installation code. The secret will be used for authorization later on. Using the installation code instead of a file path, you can immediately install the tapp on any chayns site ( Site Management -> Tapps -> Add Tapp -> External Tapp ).<br>
+After you registered your tapp in the administration, you will receive a tapp secret and an installation code. The secret will be used for authorization later on.<br>
+Using the installation code instead of a file path, you can immediately install the tapp on any chayns site ( Site Management -> Tapps -> Add Tapp -> External Tapp ).<br>
 
 ### Table of Contents
 1. [Home](https://github.com/TobitSoftware/chayns-backend/wiki/)
