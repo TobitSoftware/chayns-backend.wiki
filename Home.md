@@ -7,9 +7,7 @@ The TSPN ('Tobit.Software Partner Network') is a place where our partners and ex
 
 After you registered your tapp in the administration, you will receive a tapp secret and an installation code. The secret will be used for authorization later on.<br>
 Using the installation code instead of a file path, you can immediately install the tapp on any chayns site ( Site Management -> Tapps -> Add Tapp -> External Tapp ).<br>
-Yet there isn't that much Backend API functionallity.
-
-[Getting Started](https://GitHub.com/TobitSoftware/chayns-backend/wiki/getting-started)
+Yet there isn't that much Backend API functionallity.. [Getting Started](https://GitHub.com/TobitSoftware/chayns-backend/wiki/getting-started).
 
 ### Table of Contents
 1. [Home](https://github.com/TobitSoftware/chayns-backend/wiki/)
