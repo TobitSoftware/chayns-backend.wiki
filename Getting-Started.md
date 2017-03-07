@@ -12,7 +12,7 @@ The current available permissions are
 * Intercom
 * Mail
 
-The requests in frontend and backend have the same structure. For the authorization you can use the Tapp Secret along with the TappID in the backend or a PageAccessToken in the frontend. (Take a look at [Authorization](https://github.com/TobitSoftware/chayns-backend/wiki/Authorization)
+The requests in frontend and backend have the same structure. For the authorization you can use the Tapp Secret along with the TappID in the backend or a PageAccessToken in the frontend. (Take a look at [Authorization](https://github.com/TobitSoftware/chayns-backend/wiki/Authorization) )
 
 The request structure looks like
 ```
