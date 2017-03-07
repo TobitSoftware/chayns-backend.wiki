@@ -16,7 +16,7 @@ You have to replace {TappId} and {Secret} (including the brackets) with the tapp
 ***
 
 ### PageAccessToken 
-The PageAccessToken it only 15 minutes valid. You can use it to communicate directly with the API Server. To get a Token you have to run a POST request. 
+The PageAccessToken is only 15 minutes valid. You can use it to communicate directly with the API Server. To get a Token you have to run a POST request. 
 
 ```
 POST https://api.chayns.net/v2.0/{LocationID}/AccessToken
