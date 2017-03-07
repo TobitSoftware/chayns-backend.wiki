@@ -1,11 +1,10 @@
 Welcome to our chayns backend wiki. In this wiki we want to give you a small insight on how to work with the chayns® Backend API. It contains an introduction to the backend api, all the version changes and a complete reference for all functions.
 
-To use the chayns® Backend API, you have to register your Tapp in the Tapp Administration in the [TSPN](https://en.tspn.tobit.software/).<br>
-With the registration, you will get a Tapp Secret. This secret is very important and you shouldn't use your secret in your frontend!
+The chayns Backend API is an addition to the chayns Frontend API and provides even more functionality. It allows you to read user data, send intercom messages and push notifications to your customers, to manage UAC groups, and much more.
 
-All API calls will be verified by the Tapp Secret along with the TappID, or by a PageAccessToken. If you want to send the backend API requests from the frontend, you have to use a PageAccessToken. See the [Getting Started](https://github.com/TobitSoftware/chayns-backend/wiki/Getting-Started) for more information.
-
-![](http://chayns1.tobit.com/SlitteRessource/API/v3.1/docs/Images/backend-token.png)
+First of all you need to register your tapp in the tapp administration on the [TSPN](https://en.tspn.tobit.software/). The TSPN ('Tobit.Software Partner Network') ..<br>
+After you registered your tapp in the administration, you will receive a tapp secret and an installation code. The secret will be used for authorization purposes later on.<br>
+Using the installation code instead of a file path, you can immediately install the tapp on any chayns site.
 
 ### Table of Contents
 1. [Home](https://github.com/TobitSoftware/chayns-backend/wiki/)
