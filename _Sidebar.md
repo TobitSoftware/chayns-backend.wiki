@@ -1,6 +1,7 @@
 ## Table of Contents
 
 1. <a href="https://github.com/TobitSoftware/chayns-backend/wiki">Home</a>
+1. <a href="https://github.com/TobitSoftware/chayns-backend/wiki/Getting-Started">Getting Started</a>
 2. <a href="https://github.com/TobitSoftware/chayns-backend/wiki/Authorization">Authorization</a>
 3. <a href="https://github.com/TobitSoftware/chayns-backend/wiki/Parameters,-Fields-&-Filters">Parameters, Fields & Filters</a>
 4. <a href="https://github.com/TobitSoftware/chayns-backend/wiki/Reference">Reference</a>
