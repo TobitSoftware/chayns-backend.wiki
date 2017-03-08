@@ -31,7 +31,7 @@ Now open the project you selected and add the tapp secret of your developer tapp
 * C#: Go to Controllers -> LocationController.cs and insert the tapp secret into the 'Secret'-variable
   * -> Rebuild the project
 * NodeJS: Go to Src -> index.js and insert the tapp secret into the 'Secret'-variable
-  * -> Execute 'npm run server' via the NodeJS command line while in the NodeJS directory (if the server isn't running already)
+  * -> Execute 'npm run server' via the NodeJS command line while in the NodeJS directory (if the server is running already, it refreshs itself)
 
 ### Step 5 - Try it out
 Now you can open the tapp on your chayns site and you can see the location info plotted in a content__card element.
