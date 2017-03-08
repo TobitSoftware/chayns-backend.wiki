@@ -1,5 +1,5 @@
 This is a Step-By-Step Getting Started, that will help you setting up your first running projects using chayns® and the chayns® Backend API.<br>
-It is based on the GetLocationInfo-tapp located in this [Repository](https://github.com/TobitSoftware/chayns-backend/) and show you the basics of setting up a project for working with the chayns® Backend API.
+It is based on the GetLocationInfo-tapp located in this [Repository](https://github.com/TobitSoftware/chayns-backend/) and shows you the basics of setting up a project for working with the chayns® Backend API.
 
 ### Requirements
 * [chayns® site](https://chayns.tobit.software/Website) (free)
@@ -43,4 +43,9 @@ The information shown are the name of your chayns site, it's siteId, locationId 
 ***
 
 ### Conclusion
-The example used in this Getting Started 
+The example used in this Getting Started showed you the basics of working with the chayns® Backend API.<br>
+It contains the code you need to fetch your own api which then will request the chayns Backend API and returns the response to the client.<br>
+You have learned how to register a developer tapp in the Tobit Software Partner Network and how to implement them on your own chayns site.<br>
+
+Last but not least you can take a look at our [code snippets](https://github.com/TobitSoftware/chayns-snippets).<br>
+The Repository is a collection of frontend and backend snippets you can copy to your own project easily, since they work in the same way as this sample project.
