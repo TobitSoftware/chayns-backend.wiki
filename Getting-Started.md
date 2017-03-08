@@ -8,7 +8,7 @@ This is a Step-By-Step Getting Started, that will help you setting up your first
 
 ### Step 1 - Clone the project
 Clone or download the project from this [repository](https://github.com/TobitSoftware/chayns-backend/).<br>
-Now choose the programming language for the backend (C# or NodeJS).<br>
+Now choose a programming language for the backend (C# or NodeJS).<br>
 Make sure that the backend project and the index.html file located in the 'GetLocationInfo' folder can be reached through the WWW.<br>
 Follow the setup instructions for one of the backend projects and make sure that the fetch-method in the index.html file is pointing to the backend.
 
