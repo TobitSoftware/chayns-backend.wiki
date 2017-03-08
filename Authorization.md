@@ -35,3 +35,6 @@ permissions = ['PublicInfo', 'UserInfo', 'DeviceInfo', 'SeeUAC', 'EditUAC', 'Pus
 
 The request will return a JSON-object, that contains an string-array named 'data'. The first item of the array is the PageAccessToken.<br>
 
+### how it works
+![PageAccessToken](http://chayns1.tobit.com/SlitteRessource/images/ChaynsDevelop/PageAccessToken.png)
+
