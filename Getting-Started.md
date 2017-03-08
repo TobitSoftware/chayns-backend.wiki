@@ -12,7 +12,7 @@ Now choose a programming language for the backend (C# or NodeJS).<br>
 Make sure that the backend project and the index.html file located in the 'GetLocationInfo' folder can be reached through the WWW.<br>
 Follow the setup instructions for one of the backend projects and make the fetch-method in the index.html file pointing to your backend.
 
-### Step 2 - Create a developer tapp
+### Step 2 - Register a developer tapp
 Go to the tapp administration and register a new tapp. Call it whatever you want, but in the url field, point at the index.html mentioned in the last step.<br>
 Select the required permission PublicInfo (The required permissions are listed for each api endpoint in the reference).<br> 
 Note the tapp secret and installation code.<br>
@@ -35,3 +35,8 @@ Now open the project you selected and add the tapp secret of your developer tapp
 
 ### Step 5 - Try it out
 Now you can open the tapp on your chayns site and you can see the location info plotted in a content__card element.
+
+***
+
+### Conclusion
+tba
