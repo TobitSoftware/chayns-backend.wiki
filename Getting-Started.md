@@ -1,5 +1,23 @@
-So you have successfully registered your tapp in the developer administration?<br>
-You may have noticed the 'permissions' accordion while configuring the tapp.
+This is a Step-By-Step Getting Started, that will help you setting up your first running projects using chayns® and the chayns® Backend API.
+
+### Requirements
+* chayns® site (free)
+* chayns® partner account (tspn)
+* webserver (local-)
+* Microsoft Visual Studio
+
+### Step 1 - Clone the project
+Clone or download the project from this [repository](https://github.com/TobitSoftware/chayns-backend/).<br>
+Make sure that the index.html file located in the 'GetLocationInfo' folder can be reached through the WWW.<br>
+
+### Step 2 - Create a developer tapp
+Go to the tapp administration and register a new tapp. Call it whatever you want, but in the url field, point at the index.html mentioned in the last step.<br>
+Select the required permission PublicInfo (The required permissions are listed for each api endpoint in the reference).<br> 
+Note the tapp secret and installation code.<br>
+The secret is required for authorization later on, the installation code is used to install this developer tapp on any chayns site.
+
+### Step 3 - Installing the tapp
+On your chayns site, go to the configuration -> Tapps -> Add Tapp -> External 
 
 These permissions are fundamental to the chayns Backend API, since they are required in every request to the API (the required permissions for each request are listed in the specific reference. In the tapp administration just select all the permissions you need).<br>
 The current available permissions are
