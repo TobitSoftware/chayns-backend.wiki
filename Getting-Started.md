@@ -36,7 +36,7 @@ Now open the project you selected and add the tapp secret of your developer tapp
 
 ### Step 5 - Try it out
 Now you can open the tapp on your chayns site and you can see the location info plotted in a content__card element.<br>
-The information shown are the name of your chayns site, its siteId, locationId and the count of registered users.
+The information shown are the name of your chayns site, it's siteId, locationId and the count of registered users.
 
 ***
 
