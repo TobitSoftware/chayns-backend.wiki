@@ -15,7 +15,7 @@ You have to replace {TappId} and {Secret} (including the brackets) with the tapp
 
 ***
 
-### PageAccessToken [(Snippet)](https://github.com/TobitSoftware/chayns-snippets/tree/master/CreatePageAccessToken)
+### PageAccessToken [(Snippet)](https://github.com/TobitSoftware/chayns-snippets/tree/master/Backend/CreatePageAccessToken)
 The PageAccessToken is only 15 minutes valid. You can use it to communicate directly with the API Server from your frontend. To get a Token you have to run a POST request from your backend to the backend API using. The token can be refreshed anytime during the 15 minutes.
 
 ```
