@@ -15,15 +15,15 @@ The backend project and the index.html file located in the 'GetLocationInfo' fol
 ### Step 2 - Register a developer tapp
 1. Register a new developer tapp in the tapp administration in the [TSPN](https://tspn.tobit.software).<br>
 2. Choose a name, then in the url field, point to the index.html mentioned in the last step.<br>
-3. Check the required permission PublicInfo (The required permissions are listed in the reference for each api endpoint).<br> 
+3. Check the required permission PublicInfo (The required permissions are listed in the reference for each api endpoint).
+
 Note the tapp secret and installation code.<br>
 The secret is required for authorization later on, the installation code is used to install this developer tapp on any chayns site.
 
 ### Step 3 - Install the tapp
 1. On your chayns site, go to Configuration -> Tapps -> Add Tapp -> External Content.<br>
 2. Choose any name. Where it asks you to add an URL, just insert the installation code you copied from the tapp administration.<br>
-3. Now you can to agree to the requested permissions of the tapp you set in the tapp administration. Go ahead an the tapp is installed.<br>
-Now go to the tapp and you will see a little intro text.
+3. Now you can to agree to the requested permissions of the tapp you set in the tapp administration. Go ahead an the tapp is installed.
 
 ### Step 4 - Tapp Secret
 If you open the console while on the tapp, there is an error log caused by a 409-http error.<br>
