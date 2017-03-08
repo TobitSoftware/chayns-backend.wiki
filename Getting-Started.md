@@ -13,8 +13,9 @@ Make sure that the backend project and the index.html file located in the 'GetLo
 If you move the api to an other server, adjust the url in the index.html file, since it is pointing to localhost.
 
 ### Step 2 - Register a developer tapp
-Go to the tapp administration and register a new tapp. Call it whatever you want, but in the url field, point at the index.html mentioned in the last step.<br>
-Select the required permission PublicInfo (The required permissions are listed for each api endpoint in the reference).<br> 
+Go to the tapp administration and register a new tapp.<br>
+Call it whatever you want, but in the url field, point to the index.html mentioned in the last step.<br>
+Select the required permission PublicInfo (The required permissions are listed in the reference for each api endpoint).<br> 
 Note the tapp secret and installation code.<br>
 The secret is required for authorization later on, the installation code is used to install this developer tapp on any chayns site.
 
