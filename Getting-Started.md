@@ -26,8 +26,8 @@ The secret is required for authorization later on, the installation code is used
 3. Now you can to agree to the requested permissions of the tapp you set in the tapp administration. Go ahead an the tapp is installed
 
 ### Step 4 - Tapp Secret
-If you open the console while on the tapp, there is an error log caused by a 409-http error.<br>
-This is caused by the API because there is no tapp secret stored in the code.
+If you open the console while on the tapp, there is an error log due to a 409-http error.<br>
+This is caused by the API because there is no tapp secret stored in the code and the request it performs is unauthorized.
 1. Open the project you selected and add the tapp secret of your developer tapp
 2. Follow the instructions 
 * C#: Go to Controllers -> LocationController.cs and insert the tapp secret into the 'Secret'-variable
