@@ -34,7 +34,8 @@ Now open the project you selected and add the tapp secret of your developer tapp
   * -> Execute 'npm run server' via the NodeJS command line while in the NodeJS directory (if the server is running already, it refreshs itself)
 
 ### Step 5 - Try it out
-Now you can open the tapp on your chayns site and you can see the location info plotted in a content__card element.
+Now you can open the tapp on your chayns site and you can see the location info plotted in a content__card element.<br>
+The information shown are the name of your chayns site, its siteId, locationId and the count of registered users.
 
 ***
 
