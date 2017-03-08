@@ -1,4 +1,5 @@
-This is a Step-By-Step Getting Started, that will help you setting up your first running projects using chayns® and the chayns® Backend API.
+This is a Step-By-Step Getting Started, that will help you setting up your first running projects using chayns® and the chayns® Backend API.<br>
+It is based on the GetLocationInfo-tapp located in this [Repository](https://github.com/TobitSoftware/chayns-backend/) and show you the basics of setting up a project for working with the chayns® Backend API.
 
 ### Requirements
 * [chayns® site](https://chayns.tobit.software/Website) (free)
@@ -7,7 +8,7 @@ This is a Step-By-Step Getting Started, that will help you setting up your first
 * webserver (local-)
 
 ### Step 1 - Clone the project
-1. Clone or download the project from this [repository](https://github.com/TobitSoftware/chayns-backend/). It is located in the 'GetLocationInfo'-subdirectory
+1. Clone or download the project from this [Repository](https://github.com/TobitSoftware/chayns-backend/). It is located in the 'GetLocationInfo'-subdirectory
 2. Choose a programming language for the backend (C# or NodeJS).<br>
 The backend project and the index.html file located in the 'GetLocationInfo' folder need to be available through the WWW
 3. If you move the api to an other server, adjust the url in the index.html file, since it is pointing to localhost
