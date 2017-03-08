@@ -4,11 +4,13 @@ This is a Step-By-Step Getting Started, that will help you setting up your first
 * chayns® site (free)
 * chayns® partner account (tspn)
 * webserver (local-)
-* Microsoft Visual Studio
+* Microsoft Visual Studio / NodeJS
 
 ### Step 1 - Clone the project
 Clone or download the project from this [repository](https://github.com/TobitSoftware/chayns-backend/).<br>
-Make sure that the index.html file located in the 'GetLocationInfo' folder can be reached through the WWW.<br>
+Now choose the programming language for the backend (C# or NodeJS).<br>
+Make sure that the backend project and the index.html file located in the 'GetLocationInfo' folder can be reached through the WWW.<br>
+Follow the setup instructions for one of the backend projects and make sure that the fetch-method in the index.html file is pointing to the backend.
 
 ### Step 2 - Create a developer tapp
 Go to the tapp administration and register a new tapp. Call it whatever you want, but in the url field, point at the index.html mentioned in the last step.<br>
@@ -16,30 +18,20 @@ Select the required permission PublicInfo (The required permissions are listed f
 Note the tapp secret and installation code.<br>
 The secret is required for authorization later on, the installation code is used to install this developer tapp on any chayns site.
 
-### Step 3 - Installing the tapp
-On your chayns site, go to the configuration -> Tapps -> Add Tapp -> External 
+### Step 3 - Install the tapp
+On your chayns site, go to the configuration -> Tapps -> Add Tapp -> External Content.<br>
+Choose any name. Where it says to add an URL, just insert the installation code you copied from the tapp administration.<br>
+Now you have to agree to the requested permissions of the tapp you set in the tapp administration. Go ahead an the tapp is installed.<br>
+Now go to the tapp and you will see a little intro text.
 
-These permissions are fundamental to the chayns Backend API, since they are required in every request to the API (the required permissions for each request are listed in the specific reference. In the tapp administration just select all the permissions you need).<br>
-The current available permissions are
-* PublicInfo
-* UserInfo
-* SeeUAC
-* EditUAC
-* DeviceInfo
-* Push 
-* Intercom
-* Mail
+### Step 4 - Tapp Secret
+If you open the console while on the tapp, there is an error log caused by a 409-http error.<br>
+This is caused by the API because there is no tapp secret stored in the code.<br>
+Now open the project you selected and add the tapp secret of your developer tapp.
+* C#: Go to Controllers -> LocationController.cs and insert the tapp secret into the 'Secret'-variable
+  * -> Rebuild the project
+* NodeJS: Go to Src -> index.js and insert the tapp secret into the 'Secret'-variable
+  * -> Execute 'npm run server' via the NodeJS command line while in the NodeJS directory (if the server isn't running already)
 
-## Structure
-
-The requests in frontend and backend have the same structure. For the authorization you can use the Tapp Secret along with the TappID in the backend or a PageAccessToken in the frontend. (Take a look at [Authorization](https://github.com/TobitSoftware/chayns-backend/wiki/Authorization) )
-
-The request structure looks like
-```
-https://api.chayns.net/{APIVersion}/{LocationID}/{Controller}/{ObjectID} 
-```
-
-* the ApiVersion is a compound of the letter 'v' and the API version. I.e. it could look like 'v2.0'
-* the ObjectID parameter is optional (see references)
-
-In addition it is possible to filter your GET requests with fields and filters. Take a look at this page for more information on [parameters, fields and filters](https://github.com/TobitSoftware/chayns-backend/wiki/Parameters,-Fields-&-Filters).
+### Step 5 - Try it out
+Now you can open the tapp on your chayns site and you can see the location info plotted in a content__card element.
