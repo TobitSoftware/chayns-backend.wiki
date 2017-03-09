@@ -12,7 +12,8 @@ It is based on the GetLocationInfo-tapp located in this [Repository](https://git
 2. Choose a programming language for the backend (C# or NodeJS).
 3. Follow the setup instructions inside the language folders for setting up the project properly.<br>
 The backend project and the index.html file located in the 'GetLocationInfo' folder need to be available through the WWW.
-4. If you move the api to an other server, adjust the url in the index.html file, since it is pointing to localhost
+4. In the index.html file, replace the fetch url with the variable pointing to your selected backend.
+5. If you move the api to an other server, adjust the url in the index.html file, since it is pointing to localhost
 
 ### Step 2 - Register a developer tapp
 1. Register a new developer tapp in the tapp administration in the [TSPN](https://tspn.tobit.software)
