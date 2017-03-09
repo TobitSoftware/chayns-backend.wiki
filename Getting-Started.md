@@ -10,7 +10,8 @@ It is based on the GetLocationInfo-tapp located in this [Repository](https://git
 ### Step 1 - Clone the project
 1. Clone or download the project from this [Repository](https://github.com/TobitSoftware/chayns-backend/). It is located in the 'GetLocationInfo'-subdirectory
 2. Choose a programming language for the backend (C# or NodeJS).<br>
-The backend project and the index.html file located in the 'GetLocationInfo' folder need to be available through the WWW
+The backend project and the index.html file located in the 'GetLocationInfo' folder need to be available through the WWW.<br>
+Follow the setup instructions inside the language folders for setting up the project properly.
 3. If you move the api to an other server, adjust the url in the index.html file, since it is pointing to localhost
 
 ### Step 2 - Register a developer tapp
