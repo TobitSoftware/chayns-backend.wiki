@@ -21,6 +21,7 @@ The part 'TappID:Secret' has to be Base64 encoded.
 * UacIds (optional) : int[] - Recipient list containing UAC groupIds.
 * UserIds (otpional) : int[] - Recipient list containing userIds.
 * ReceiverLocationIds (optional) : int[] - Recipient list containing locationIds.
+* ThreadName (optional) : string - Creates a new chat named after this parameter or sends a message to an existing chat with this name.
 * UseGroupChat (optional) : boolean - If true, creates a group chat with all receivers of the message or if false, creates single chats for each receiver.
 * UserAccessToken (optional) : string - Sends a message from the current user to the site. Token: chayns.env.user.tobitAccessToken.
 
