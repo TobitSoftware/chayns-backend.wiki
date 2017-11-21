@@ -24,6 +24,14 @@ The part 'TappID:Secret' has to be Base64 encoded.
 * ThreadName (optional) : string - Creates a new chat named after this parameter or sends a message to an existing chat with this name.
 * UseGroupChat (optional) : boolean - If true, creates a group chat with all receivers of the message or if false, creates single chats for each receiver.
 * UserAccessToken (optional) : string - Sends a message from the current user to the site. Token: chayns.env.user.tobitAccessToken.
+* Images (optional) : Image[] - Images that will be added to the message (currently only the first image will be shown).
+
+```json
+//Example Image
+{
+    "url": "https://tsimg.space/v1/Images/f16d3d26-9cdc-e611-837b-00155d00f416.jpg"
+}
+``` 
 
 **Parameter**
 * LocationID : int - Can be found in chayns.env.site.
